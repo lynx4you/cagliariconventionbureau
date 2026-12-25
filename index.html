@@ -190,8 +190,8 @@ details{margin-top:28px;font-size:16px;color:var(--soft)}summary{cursor:pointer;
 {const f=document.getElementById('modulo'),o=document.getElementById('esito'),b=document.getElementById('invia');
 const say=(t,e)=>{o.textContent=t;o.className=e?'err':''};
 // Incollare qui l'indirizzo del modulo Formspree, per esempio https://formspree.io/f/xxxxxxx
-// Finché resta vuoto, l'invio apre il programma di posta con i dati già compilati.
-const FORM_ENDPOINT='',MAIL_TO='maurizio.battelli@gmail.com';
+// Se si svuota, l'invio apre il programma di posta con i dati già compilati.
+const FORM_ENDPOINT='https://formspree.io/f/xnpvldbl',MAIL_TO='maurizio.battelli@gmail.com';
 f.addEventListener('submit',async ev=>{ev.preventDefault();
  if(f._gotcha.value)return;
  const d=Object.fromEntries(new FormData(f));delete d._gotcha;
